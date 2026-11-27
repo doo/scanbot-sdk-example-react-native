@@ -3,7 +3,6 @@ import {StyleSheet} from 'react-native';
 import {SafeAreaProvider, SafeAreaView} from 'react-native-safe-area-context';
 
 import ScanbotSDK, {SdkConfiguration} from 'react-native-scanbot-sdk';
-import {DocumentDirectoryPath} from 'react-native-fs';
 import {NavigationContainer} from '@react-navigation/native';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
 import {
@@ -71,12 +70,6 @@ function App() {
         console.error('Error initializing Scanbot SDK:', error.message);
         errorMessageAlert('Error initializing Scanbot SDK:\n' + error.message);
       });
-
-    console.log(
-      `Using ${
-        (global as any)?.nativeFabricUIManager ? 'New' : 'Old'
-      } Architecture`,
-    );
   }, []);
 
   const documentValues = useDocument();
