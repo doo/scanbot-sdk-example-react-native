@@ -1,4 +1,4 @@
-import {DocumentDirectoryPath} from 'react-native-fs';
+import {Dirs} from 'react-native-file-access';
 
 import {
   autorelease,
@@ -23,7 +23,7 @@ async function imageRefUsage(imageFileUri: string) {
        *  - Useful for storing the processed image or for sharing it with other applications.
        */
       const saveImageRefAtPath = await ref.saveImage(
-        DocumentDirectoryPath + '/saved_image.jpg',
+        Dirs.DocumentDir + '/saved_image.jpg',
         new SaveImageOptions({
           quality: 80,
         }),

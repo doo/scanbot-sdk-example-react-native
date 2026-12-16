@@ -1859,8 +1859,30 @@ PODS:
     - React-utils (= 0.88.1)
     - ReactNativeDependencies
   - ReactNativeDependencies (0.88.1)
-  - RNFS (2.20.0):
+  - ReactNativeFileAccess (4.0.4):
+    - hermes-engine
+    - RCTRequired
+    - RCTTypeSafety
+    - React-bridging
     - React-Core
+    - React-Core-prebuilt
+    - React-cxxstableapi
+    - React-debug
+    - React-Fabric
+    - React-featureflags
+    - React-graphics
+    - React-ImageManager
+    - React-jsi
+    - React-NativeModulesApple
+    - React-RCTFabric
+    - React-renderercss
+    - React-rendererdebug
+    - React-utils
+    - ReactCodegen
+    - ReactCommon/turbomodule/core
+    - ReactNativeDependencies
+    - Yoga
+    - ZIPFoundation
   - RNScanbotSDK (10.0.1):
     - hermes-engine
     - RCTRequired
@@ -1960,6 +1982,7 @@ PODS:
     - ReactNativeDependencies
   - Yoga (0.0.0):
     - React-Core-prebuilt
+  - ZIPFoundation (0.9.21)
 
 DEPENDENCIES:
   - boost (from `build/rndeps-facades/boost`)
@@ -2050,12 +2073,16 @@ DEPENDENCIES:
   - ReactCodegen (from `build/generated/ios/ReactCodegen`)
   - ReactCommon/turbomodule/core (from `../node_modules/react-native/ReactCommon`)
   - ReactNativeDependencies (from `../node_modules/react-native/third-party-podspecs/ReactNativeDependencies.podspec`)
-  - RNFS (from `../node_modules/react-native-fs`)
+  - ReactNativeFileAccess (from `../node_modules/react-native-file-access`)
   - RNScanbotSDK (from `../node_modules/react-native-scanbot-sdk`)
   - RNScreens (from `../node_modules/react-native-screens`)
   - RNShare (from `../node_modules/react-native-share`)
   - SocketRocket (from `build/rndeps-facades/SocketRocket`)
   - Yoga (from `build/rncore-facades/Yoga`)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs:
+    - ZIPFoundation
 
 EXTERNAL SOURCES:
   boost:
@@ -2233,8 +2260,8 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native/ReactCommon"
   ReactNativeDependencies:
     :podspec: "../node_modules/react-native/third-party-podspecs/ReactNativeDependencies.podspec"
-  RNFS:
-    :path: "../node_modules/react-native-fs"
+  ReactNativeFileAccess:
+    :path: "../node_modules/react-native-file-access"
   RNScanbotSDK:
     :path: "../node_modules/react-native-scanbot-sdk"
   RNScreens:
@@ -2334,12 +2361,13 @@ SPEC CHECKSUMS:
   ReactCodegen: 944c3b82977d2940d595087c48c280764515950a
   ReactCommon: b815fa26d04751d8b1a076de6888634fb34fb44e
   ReactNativeDependencies: a5164c3ebbe90d992022b5d9cbabbf770a6d7d05
-  RNFS: 4ac0f0ea233904cb798630b3c077808c06931688
+  ReactNativeFileAccess: 4837e59748dfca5510350bf2bedcb6c93c1c3d08
   RNScanbotSDK: 168d449dcbeb5d17ab954bfb5196b233d74b3977
   RNScreens: 67fd45f1f30aa2849ab847156c133bd592a26533
   RNShare: 520bcea3f933b1a04a69ed02f6174ae95b80a202
   SocketRocket: d57b1af80c029e12a75cd9b218287c67381e4593
   Yoga: 58b502c52b14ad3c4468805d461fc37d275c2a42
+  ZIPFoundation: 615b6d5e72037b6d5d83eb77efcb8b55f0eca272
 
 PODFILE CHECKSUM: 90fdbc1c013f2936245ce8959fa4be94166ff698
 

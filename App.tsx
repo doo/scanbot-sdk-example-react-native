@@ -50,7 +50,7 @@ export const initializationConfiguration = new SdkConfiguration({
   storageImageFormat: IMAGE_FILE_FORMAT, // Format of stored images
   storageImageQuality: 80, // Quality of stored images
   // Optional custom storage directory
-  // storageBaseDirectory: DocumentDirectoryPath + '/my-custom-storage',
+  // storageBaseDirectory: Dirs.DocumentDir + '/my-custom-storage',
 });
 
 // Set the following properties to enable encryption.

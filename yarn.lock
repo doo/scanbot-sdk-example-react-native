@@ -3034,13 +3034,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"base-64@npm:^0.1.0":
-  version: 0.1.0
-  resolution: "base-64@npm:0.1.0"
-  checksum: 10/5a42938f82372ab5392cbacc85a5a78115cbbd9dbef9f7540fa47d78763a3a8bd7d598475f0d92341f66285afd377509851a9bb5c67bbecb89686e9255d5b3eb
-  languageName: node
-  linkType: hard
-
 "base64-js@npm:^1.2.3, base64-js@npm:^1.3.1, base64-js@npm:^1.5.1":
   version: 1.5.1
   resolution: "base64-js@npm:1.5.1"
@@ -6674,19 +6667,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-fs@npm:2.20.0":
-  version: 2.20.0
-  resolution: "react-native-fs@npm:2.20.0"
-  dependencies:
-    base-64: "npm:^0.1.0"
-    utf8: "npm:^3.0.0"
+"react-native-file-access@npm:^4.0.4":
+  version: 4.0.4
+  resolution: "react-native-file-access@npm:4.0.4"
   peerDependencies:
+    react: "*"
     react-native: "*"
-    react-native-windows: "*"
+    react-native-macos: "*"
   peerDependenciesMeta:
-    react-native-windows:
+    react-native-macos:
       optional: true
-  checksum: 10/372e59f55d5e544e87093d832896fa3d56ba9802ca140c17b4b8903afe047714e022d3b1a2ddf18d744cb7f4f973593c8083641db9ae0768688b1390078d67a2
+  checksum: 10/26a64c077bbf7aefd1adad6f6564392ff31947d1296394c1fae5b513024e73bc463d213ae4d0e5d8d8339f457b5c7d534fe95990c881e8000f64f4f7ba78ea56
   languageName: node
   linkType: hard
 
@@ -7101,7 +7092,7 @@ __metadata:
     prettier: "npm:2.8.8"
     react: "npm:19.3.0"
     react-native: "npm:0.88.1"
-    react-native-fs: "npm:2.20.0"
+    react-native-file-access: "npm:^4.0.4"
     react-native-image-picker: "npm:^8.3.0"
     react-native-safe-area-context: "npm:^5.11.1"
     react-native-scanbot-sdk: "npm:10.0.1"
@@ -7955,13 +7946,6 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
   checksum: 10/cc102e193d079dda118846627f97ac8d34059ae7e1112188ed6330bd42a6b31c209cbb39923d4d663ddc42e5969913015778397131fcd3249909756c88ba9906
-  languageName: node
-  linkType: hard
-
-"utf8@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "utf8@npm:3.0.0"
-  checksum: 10/31d19c4faacbb65b09ebc1c21c32b20bdb0919c6f6773cee5001b99bb83f8e503e7233c08fc71ebb34f7cfebd95cec3243b81d90176097aa2f286cccb4ce866e
   languageName: node
   linkType: hard
 
