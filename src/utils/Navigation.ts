@@ -17,6 +17,7 @@ export enum Screens {
   DOCUMENT_PAGE_RESULT = 'documentPageResult',
   CREDIT_CARD_RESULT = 'creditCardResult',
   DOCUMENT_SCANNER_VIEW = 'documentScannerView',
+  CHECK_SCANNER_VIEW = 'checkScannerView',
   CROPPING_VIEW = 'croppingView',
 }
 
@@ -30,6 +31,7 @@ export const ScreenTitles: Record<Screens, string> = {
   [Screens.DOCUMENT_PAGE_RESULT]: 'Document Page',
   [Screens.CREDIT_CARD_RESULT]: 'Credit Card Result',
   [Screens.DOCUMENT_SCANNER_VIEW]: 'Document Scanner View',
+  [Screens.CHECK_SCANNER_VIEW]: 'Check Scanner View',
   [Screens.CROPPING_VIEW]: 'Cropping View',
 };
 
@@ -57,6 +59,7 @@ export type PrimaryRoutesParamList = {
   [Screens.DOCUMENT_RESULT]: undefined;
   [Screens.DOCUMENT_PAGE_RESULT]: {pageUuid: string};
   [Screens.DOCUMENT_SCANNER_VIEW]: undefined;
+  [Screens.CHECK_SCANNER_VIEW]: undefined;
   [Screens.CROPPING_VIEW]: {fileURI: string};
 };
 
