@@ -85,6 +85,10 @@ export function HomeScreen() {
           onPress={() => navigation.navigate(Screens.CHECK_SCANNER_VIEW)}
         />
         <FeatureItem
+          title={'MRZ Scanner View (Classic UI)'}
+          onPress={() => navigation.navigate(Screens.MRZ_SCANNER_VIEW)}
+        />
+        <FeatureItem
           title={'Cropping View (Classic UI)'}
           onPress={onCroppingView}
         />
