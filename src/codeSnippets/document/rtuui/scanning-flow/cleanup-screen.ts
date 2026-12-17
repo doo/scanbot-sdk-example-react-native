@@ -19,11 +19,6 @@ async function startScanning() {
     /** The maximum number of undo/redo steps kept in memory. Use a smaller value to save memory. */
     cleanupConfiguration.engineConfiguration.maxUndoRedoStackSize = 4;
 
-    /** Downscales the stroke area to this value in pixels (width x height)
-     *  to limit memory consumption and to speed up the cleanup.
-     *  The smaller the value the faster it is, but the quality is lower too. */
-    cleanupConfiguration.engineConfiguration.maxCleanupResolution = 1200000;
-
     /** Show an introduction screen the first time the user opens the cleanup screen. */
     cleanupConfiguration.introduction.showAutomatically = true;
 
@@ -47,9 +42,8 @@ async function startScanning() {
     cleanupConfiguration.toolbar.strokeSizeSlider.title.text = 'Brush size';
 
     /** Customize the stroke size indicator, the round preview of the current brush. */
-    cleanupConfiguration.strokeSizeIndicator.borderColor = '#00C853';
-    cleanupConfiguration.strokeSizeIndicator.backgroundColor = '#00C853';
-    cleanupConfiguration.strokeSizeIndicator.opacity = 0.9;
+    cleanupConfiguration.stroke.indicator.borderColor = '#00C853';
+    cleanupConfiguration.stroke.indicator.opacity = 0.9;
 
     /** Customize the alert dialogs shown when resetting the edits or when cancelling with unsaved changes. */
     cleanupConfiguration.resetAllEditsAlertDialog.title.text =
