@@ -3,7 +3,6 @@ import {StyleSheet} from 'react-native';
 import {SafeAreaProvider, SafeAreaView} from 'react-native-safe-area-context';
 
 import ScanbotSDK, {SdkConfiguration} from 'react-native-scanbot-sdk';
-import {DocumentDirectoryPath} from 'react-native-fs';
 import {NavigationContainer} from '@react-navigation/native';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
 import {
@@ -51,7 +50,7 @@ export const initializationConfiguration = new SdkConfiguration({
   storageImageFormat: IMAGE_FILE_FORMAT, // Format of stored images
   storageImageQuality: 80, // Quality of stored images
   // Optional custom storage directory
-  // storageBaseDirectory: DocumentDirectoryPath + '/my-custom-storage',
+  // storageBaseDirectory: Dirs.DocumentDir + '/my-custom-storage',
 });
 
 // Set the following properties to enable encryption.
@@ -71,12 +70,6 @@ function App() {
         console.error('Error initializing Scanbot SDK:', error.message);
         errorMessageAlert('Error initializing Scanbot SDK:\n' + error.message);
       });
-
-    console.log(
-      `Using ${
-        (global as any)?.nativeFabricUIManager ? 'New' : 'Old'
-      } Architecture`,
-    );
   }, []);
 
   const documentValues = useDocument();

@@ -15,7 +15,13 @@ export function useRemovePage() {
   const {setDocument} = useContext(DocumentContext);
 
   return useCallback(
-    async ({pageUuid, documentUuid}: {pageUuid: string; documentUuid: string}) => {
+    async ({
+      pageUuid,
+      documentUuid,
+    }: {
+      pageUuid: string;
+      documentUuid: string;
+    }) => {
       try {
         /**
          * Check the license status and return early
@@ -33,7 +39,7 @@ export function useRemovePage() {
          * Handle the result
          */
         setDocument(documentResult);
-        navigation.navigate(Screens.DOCUMENT_RESULT);
+        navigation.popTo(Screens.DOCUMENT_RESULT);
       } catch (e: any) {
         errorMessageAlert(e.message);
       }

@@ -31,7 +31,6 @@ target 'scanbotsdkexample' do
   )
 
   post_install do |installer|
-  # https://github.com/facebook/react-native/blob/main/packages/react-native/scripts/react_native_pods.rb#L197-L202
     react_native_post_install(
       installer,
       config[:reactNativePath],
@@ -46,6 +45,15 @@ target 'scanbotsdkexample' do
             config.build_settings['CLANG_CXX_LANGUAGE_STANDARD'] = 'c++17'
           end
         end
+    end
+
+    installer.pods_project.targets.each do |target|
+      target.build_configurations.each do |config|
+        current = config.build_settings['IPHONEOS_DEPLOYMENT_TARGET']
+        if current.nil? || current.to_f < min_ios_version_supported.to_f
+          config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = min_ios_version_supported
+        end
+      end
     end
   end
 end
