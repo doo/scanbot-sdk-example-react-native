@@ -30,7 +30,7 @@ export function useTextPatternScanner() {
 
       // Modify the action bar
       configuration.actionBar.flipCameraButton.visible = false;
-      configuration.actionBar.flashButton.activeForegroundColor =
+      configuration.actionBar.torchButton.activeForegroundColor =
         COLORS.SCANBOT_RED;
 
       configuration.scannerConfiguration.minimumNumberOfRequiredFramesWithEqualScanningResult = 4;

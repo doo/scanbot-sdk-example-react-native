@@ -10,9 +10,9 @@ async function startScanning() {
     /** Retrieve the instance of the action bar from the configuration object. */
     const actionBar = configuration.actionBar;
     /** Configure the flash button */
-    actionBar.flashButton.visible = true;
-    actionBar.flashButton.backgroundColor = '#C8193C';
-    actionBar.flashButton.foregroundColor = '#FFFFFF';
+    actionBar.torchButton.visible = true;
+    actionBar.torchButton.backgroundColor = '#C8193C';
+    actionBar.torchButton.foregroundColor = '#FFFFFF';
     /** Configure the zoom button */
     actionBar.zoomButton.visible = true;
     actionBar.zoomButton.backgroundColor = '#C8193C';

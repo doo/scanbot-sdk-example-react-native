@@ -2,6 +2,7 @@ import {BottomActionBar} from './BottomActionBar';
 import {
   FeatureHeader,
   FeatureItem,
+  FeatureGroup,
   ScanbotLearnMore,
 } from './HomeScreenSectionComponents';
 import {ImageFilterModal} from './ImageFilterModal';
@@ -28,6 +29,7 @@ export {
   ResultImage,
   FeatureHeader,
   FeatureItem,
+  FeatureGroup,
   ExportDocumentModal,
   PageImagePreview,
   ActionButton,

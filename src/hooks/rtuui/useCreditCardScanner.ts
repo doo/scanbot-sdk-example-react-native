@@ -46,7 +46,7 @@ export function useCreditCardScanner() {
 
       // Modify the action bar
       configuration.actionBar.flipCameraButton.visible = false;
-      configuration.actionBar.flashButton.activeForegroundColor =
+      configuration.actionBar.torchButton.activeForegroundColor =
         COLORS.SCANBOT_RED;
 
       configuration.scannerConfiguration.returnCreditCardImage = true;

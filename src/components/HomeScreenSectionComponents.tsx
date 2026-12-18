@@ -22,6 +22,21 @@ export function FeatureHeader({title}: {title: string}) {
   return <Text style={styles.sectionHeader}>{title.toUpperCase()}</Text>;
 }
 
+export function FeatureGroup({
+  title,
+  children,
+}: {
+  title?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <View style={styles.group}>
+      {title ? <Text style={styles.sectionSubHeader}>{title}</Text> : null}
+      <View style={styles.groupItems}>{children}</View>
+    </View>
+  );
+}
+
 export function ScanbotLearnMore() {
   const onPress = useCallback(() => {
     Linking.openURL('https://scanbot.io');
@@ -37,12 +52,19 @@ export function ScanbotLearnMore() {
 }
 
 const styles = StyleSheet.create({
+  group: {
+    paddingLeft: 12,
+  },
+  groupItems: {
+    paddingLeft: 12,
+  },
   sectionItem: {
     fontSize: 16,
     marginTop: 14,
     marginBottom: 5,
   },
   sectionItemContainer: {
+    paddingLeft: 16,
     borderBottomColor: '#bdbdbd',
     borderBottomWidth: 1,
   },
@@ -52,6 +74,13 @@ const styles = StyleSheet.create({
     marginBottom: 0,
     fontWeight: 'bold',
     color: '#696969',
+  },
+  sectionSubHeader: {
+    fontSize: 14,
+    marginTop: 16,
+    paddingLeft: 8,
+    fontWeight: '600',
+    color: COLORS.SCANBOT_RED,
   },
   sectionFooter: {
     textAlign: 'center',
