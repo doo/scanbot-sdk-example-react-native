@@ -21,6 +21,17 @@ export function CheckScannerViewScreen() {
   const [scanningEnabled, setScanningEnabled] = useState<boolean>(true);
   const [scannerConfiguration] = useState<CheckScannerConfiguration>(
     new CheckScannerConfiguration({
+      // Accepted check standards. Optional, by default - all checks are accepted
+      acceptedCheckStandards: [
+        'USA',
+        'FRA',
+        'KWT',
+        'AUS',
+        'IND',
+        'ISR',
+        'UAE',
+        'CAN',
+      ],
       documentDetectionMode: 'DETECT_AND_CROP_DOCUMENT',
     }),
   );
