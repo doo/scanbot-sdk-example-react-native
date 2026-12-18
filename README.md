@@ -161,4 +161,4 @@ Besides React Native, the Scanbot Document Scanner SDK is also available on:
 * [Capacitor & Ionic](https://github.com/doo/scanbot-sdk-example-capacitor-ionic)
 * [.NET MAUI](https://github.com/doo/scanbot-sdk-maui-example)
 * [Kotlin Multiplatform](https://github.com/doo/scanbot-sdk-example-kmp)
-* [Linux](https://github.com/doo/scanbot-sdk-example-linux)
+* [Linux & Windows Server](https://github.com/doo/scanbot-sdk-example-linux)

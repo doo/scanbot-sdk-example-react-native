@@ -23,7 +23,7 @@
     "react-native-file-access": "^4.0.4",
     "react-native-image-picker": "^8.3.0",
     "react-native-safe-area-context": "^5.11.1",
-    "react-native-scanbot-sdk": "10.0.1",
+    "react-native-scanbot-sdk": "11.0.0-rc.1",
     "react-native-screens": "^4.30.1",
     "react-native-share": "12.3.1"
   },

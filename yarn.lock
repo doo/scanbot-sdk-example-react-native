@@ -6701,15 +6701,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-scanbot-sdk@npm:10.0.1":
-  version: 10.0.1
-  resolution: "react-native-scanbot-sdk@npm:10.0.1"
+"react-native-scanbot-sdk@npm:11.0.0-rc.1":
+  version: 11.0.0-rc.1
+  resolution: "react-native-scanbot-sdk@npm:11.0.0-rc.1"
   dependencies:
     "@expo/config-plugins": "npm:11.0.7"
   peerDependencies:
     react: "*"
     react-native: ">=0.76"
-  checksum: 10/7c0fe2d875553ab06098e476c2256f1486711c70048990d4e210f470e1bf075b997b0e966a5a0f813ec62e860f02a8d49bd6c1887b0d08955e9dcadafb6308df
+  checksum: 10/11d6b61ee88cf8c3cdb7481f1f0c1adeb06b3c9e53f946148c89e51e15f78ba78ad4c698198b4f6a6e3663abd8b07e0f7103ed14b917c557ce2732f3ecb7656f
   languageName: node
   linkType: hard
 
@@ -7095,7 +7095,7 @@ __metadata:
     react-native-file-access: "npm:^4.0.4"
     react-native-image-picker: "npm:^8.3.0"
     react-native-safe-area-context: "npm:^5.11.1"
-    react-native-scanbot-sdk: "npm:10.0.1"
+    react-native-scanbot-sdk: "npm:11.0.0-rc.1"
     react-native-screens: "npm:^4.30.1"
     react-native-share: "npm:12.3.1"
     typescript: "npm:^6.0.3"
