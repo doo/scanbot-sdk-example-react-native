@@ -4,6 +4,7 @@ import {useFocusEffect, useNavigation} from '@react-navigation/native';
 import {ActionButton} from '@components';
 import {PrimaryRouteNavigationProp, Screens} from '@utils';
 
+// @Tag("Check Scanner View Example")
 import {
   CheckScannerConfiguration,
   CheckScanningResult,
@@ -105,6 +106,7 @@ export function CheckScannerViewScreen() {
     </View>
   );
 }
+// @EndTag("Check Scanner View Example")
 
 const styles = StyleSheet.create({
   container: {

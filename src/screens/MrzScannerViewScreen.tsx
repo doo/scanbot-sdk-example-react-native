@@ -4,6 +4,7 @@ import {useFocusEffect, useNavigation} from '@react-navigation/native';
 import {ActionButton} from '@components';
 import {PrimaryRouteNavigationProp, Screens} from '@utils';
 
+// @Tag("MRZ Scanner View Example")
 import {
   MrzScannerConfiguration,
   MrzScannerResult,
@@ -83,6 +84,7 @@ export function MrzScannerViewScreen() {
     </View>
   );
 }
+// @EndTag("MRZ Scanner View Example")
 
 const styles = StyleSheet.create({
   container: {
